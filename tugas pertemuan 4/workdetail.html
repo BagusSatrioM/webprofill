@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Work Detail | John Doe</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <div class="logo">John.</div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="work.html">Works</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="menu-toggle" onclick="toggleMenu()">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container work-detail">
+    <h1>Designing Dashboards with usability in mind</h1>
+    <span class="meta">Dashboard, UX Design</span>
+
+    <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.</p>
+
+    <img src="img/dashboard.png" alt="Dashboard Mockup">
+
+    <h2>Heading 1</h2>
+    <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.</p>
+
+    <img src="img/components.png" alt="Mobile Mockup">
+
+    <h2>Heading 2</h2>
+    <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.</p>
+
+    <img src="img/type.png" alt="Form Order">
+  </main>
+
+  <footer>
+    <div class="container footer-content">
+      <div class="social-icons">
+        <a href="#"><span>FB</span></a>
+        <a href="#"><span>IG</span></a>
+        <a href="#"><span>TW</span></a>
+        <a href="#"><span>LI</span></a>
+      </div>
+      <div class="copyright">Copyright ©2020 John Doe</div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      const nav = document.querySelector('.navbar ul');
+      nav.classList.toggle('show');
+    }
+  </script>
+</body>
+</html>

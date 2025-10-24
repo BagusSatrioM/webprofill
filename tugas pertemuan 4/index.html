@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Personal Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- Header / Navigation -->
+  <header class="header">
+    <div class="container">
+      <nav class="navbar">
+        <div class="logo">John</div>
+        <ul class="nav-links">
+          <li><a href="index.html">Works</a></li>
+          <li><a href="blog.html">Blog</a></li>
+        </ul>
+        <div class="hamburger">
+          <i class="fas fa-bars"></i>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-text">
+          <h1>Hi, I am John,<br>Creative Technologist</h1>
+          <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.</p>
+          <button class="btn">Download Resume</button>
+        </div>
+        <div class="hero-image">
+          <img src="https://via.placeholder.com/200" alt="John" class="avatar" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Recent Posts -->
+  <section class="recent-posts">
+    <div class="container">
+      <h2>Recent posts</h2>
+      <div class="posts-grid">
+        <article class="post-card">
+          <h3>Making a design system from scratch</h3>
+          <div class="post-meta">
+            <span>12 Feb 2020</span> | <span>Design, Pattern</span>
+          </div>
+          <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.</p>
+        </article>
+        <article class="post-card">
+          <h3>Creating pixel perfect icons in Figma</h3>
+          <div class="post-meta">
+            <span>12 Feb 2020</span> | <span>Figma, Icon Design</span>
+          </div>
+          <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.</p>
+        </article>
+      </div>
+      <div class="view-all">
+        <a href="blog.html">View all</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Works -->
+  <section class="featured-works">
+    <div class="container">
+      <h2>Featured works</h2>
+      <div class="works-grid">
+        <div class="work-item">
+          <img src="https://via.placeholder.com/300x200/2c2c54/ffffff?text=Dashboard" alt="Designing Dashboards" />
+          <div class="work-info">
+            <h3>Designing Dashboards</h3>
+            <div class="work-meta">
+              <span class="year">2020</span>
+              <span class="category">Dashboard</span>
+            </div>
+            <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.</p>
+          </div>
+        </div>
+        <div class="work-item">
+          <img src="https://via.placeholder.com/300x200/ff7979/ffffff?text=Portrait" alt="Vibrant Portraits" />
+          <div class="work-info">
+            <h3>Vibrant Portraits of 2020</h3>
+            <div class="work-meta">
+              <span class="year">2018</span>
+              <span class="category">Illustration</span>
+            </div>
+            <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.</p>
+          </div>
+        </div>
+        <div class="work-item">
+          <img src="https://via.placeholder.com/300x200/2c2c54/ffffff?text=Typography" alt="Malayalam Type" />
+          <div class="work-info">
+            <h3>36 Days of Malayalam type</h3>
+            <div class="work-meta">
+              <span class="year">2018</span>
+              <span class="category">Typography</span>
+            </div>
+            <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+      <p>Copyright ©2020 All rights reserved</p>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile Menu Toggle
+    document.querySelector('.hamburger').addEventListener('click', function() {
+      document.querySelector('.nav-links').classList.toggle('active');
+    });
+  </script>
+
+</body>
+</html>
